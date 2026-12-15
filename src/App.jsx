@@ -9,6 +9,16 @@ function App() {
       <Navbar />
       {/* Hero Section */}
       <Hero />
+      <section className="min-h-screen"></section>
+      <section className="min-h-screen"></section>
+      <section className="min-h-screen"></section>
+      <section className="min-h-screen"></section>
+      <section className="min-h-screen"></section>
+      <section className="min-h-screen"></section>
+      <section className="min-h-screen"></section>
+      <section className="min-h-screen"></section>
+      <section className="min-h-screen"></section>
+      <section className="min-h-screen"></section>
       {/* about section */}
       {/* projects section */}
       {/* experince section */}
