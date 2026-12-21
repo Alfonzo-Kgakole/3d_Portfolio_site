@@ -4,6 +4,7 @@ import Hero from './sections/Hero'
 import About from './sections/About'
 import Projects from './sections/Projects'
 import Experiencess from './sections/Experiencess'
+import Testimonial from "./sections/Testimonial"
 
 function App() {
   return (
@@ -20,11 +21,9 @@ function App() {
       {/* experince section */}
       <Experiencess />
       {/* testinomials section */}
+      <Testimonial />
       {/* contact section */}
       {/* footer */}
-      <section className="min-h-screen"></section>
-      <section className="min-h-screen"></section>
-      <section className="min-h-screen"></section>
       <section className="min-h-screen"></section>
       <section className="min-h-screen"></section>
       <section className="min-h-screen"></section>
