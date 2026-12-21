@@ -2,6 +2,7 @@ import React from 'react'
 import Navbar from './sections/Navbar'
 import Hero from './sections/Hero'
 import About from './sections/About'
+import Projects from './sections/Projects'
 
 function App() {
   return (
@@ -14,11 +15,11 @@ function App() {
       {/* about section */}
       <About />
       {/* projects section */}
+      <Projects />
       {/* experince section */}
       {/* testinomials section */}
       {/* contact section */}
       {/* footer */}
-      <section className="min-h-screen"></section>
       <section className="min-h-screen"></section>
       <section className="min-h-screen"></section>
       <section className="min-h-screen"></section>
