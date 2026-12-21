@@ -244,8 +244,8 @@ export const mySocials = [
 export const experiences = [
   {
     title: "Software Developer",
-    job: "Security & Defense Projects",
-    date: "2021-2023",
+    job: "Self-Employed",
+    date: "2022-2024",
     contents: [
       "Enhanced application security and developed new features, adhering to standards set by the Passive Defense Organization and National Cyberspace Center.",
       "Designed and implemented intuitive map interfaces using MapsUI, enhancing user experience and enabling seamless interactive map integration.",
@@ -255,8 +255,8 @@ export const experiences = [
     ],
   },
   {
-    title: "Back-End Developer",
-    job: "Car Manufacture",
+    title: "Mobile App Developer",
+    job: "Front-End & Back-End",
     date: "2023-2024",
     contents: [
       "Engineered systems for large-scale data ingestion and analysis, ensuring efficient data processing and storage.",
@@ -267,7 +267,7 @@ export const experiences = [
     ],
   },
   {
-    title: "Freelance Developer",
+    title: "Mobile & Web Designer",
     job: "Self-Employed",
     date: "2025-Present",
     contents: [
