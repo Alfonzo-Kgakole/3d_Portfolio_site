@@ -4,30 +4,20 @@ import Hero from './sections/Hero'
 import About from './sections/About'
 import Projects from './sections/Projects'
 import Experiencess from './sections/Experiencess'
+import Testimonial from "./sections/Testimonial"
+import Contact from './sections/Contact'
 
 function App() {
   return (
     <div className="container mx-auto max-w-7xl">
-      {/* Navbar */}
       <Navbar />
-      {/* Hero Section */}
       <Hero />
-      
-      {/* about section */}
       <About />
-      {/* projects section */}
       <Projects />
-      {/* experince section */}
       <Experiencess />
-      {/* testinomials section */}
-      {/* contact section */}
+      <Testimonial />
+      <Contact />
       {/* footer */}
-      <section className="min-h-screen"></section>
-      <section className="min-h-screen"></section>
-      <section className="min-h-screen"></section>
-      <section className="min-h-screen"></section>
-      <section className="min-h-screen"></section>
-      <section className="min-h-screen"></section>
       <section className="min-h-screen"></section>
     </div>
   )
